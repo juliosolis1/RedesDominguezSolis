@@ -1,0 +1,16 @@
+[package]
+name = "redes-core"
+version = "0.1.0"
+edition = "2021"
+description = "Motor de red UDP de RedesCall: protocolo, fragmentación, transporte, captura de video y audio"
+
+[features]
+default = ["camera", "audio"]
+camera = ["dep:nokhwa"]
+audio = ["dep:cpal"]
+
+[dependencies]
+socket2 = { version = "0.5", features = ["all"] }
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+nokhwa = { version = "0.10", features = ["input-native"], optional = true }
+cpal = { version = "0.15", optional = true }

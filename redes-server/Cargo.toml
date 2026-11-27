@@ -1,0 +1,7 @@
+[package]
+name = "redes-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+redes-core = { path = "../redes-core", default-features = false }

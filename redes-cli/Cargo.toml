@@ -1,0 +1,14 @@
+[package]
+name = "redes-cli"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["camera", "audio"]
+camera = ["redes-core/camera"]
+audio = ["redes-core/audio"]
+
+[dependencies]
+redes-core = { path = "../redes-core", default-features = false }
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+ctrlc = "3"

@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["redes-core", "redes-server", "redes-cli", "redes-rust"]
+
+[profile.dev.package."*"]
+opt-level = 2   # jpeg/captura en debug son muy lentos sin esto
